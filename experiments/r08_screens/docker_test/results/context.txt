@@ -1,0 +1,22 @@
+ctx:
+total 56
+drwxrws--- 3 nw nw  4096 Dec 17 00:35 .
+drwxrws--- 5 nw nw  4096 Dec 17 00:35 ..
+drwxrwsr-x 2 nw nw  4096 Dec 17 00:35 assets
+-rw-r--r-- 1 nw nw   504 Dec 16 16:31 Dockerfile
+-rw-r--r-- 1 nw nw  8766 Dec 16 16:31 features.py
+-rw-r--r-- 1 nw nw 15526 Dec 16 16:31 jcp_pipeline.py
+-rw-r--r-- 1 nw nw    75 Dec 16 16:31 requirements.txt
+-rw-r--r-- 1 nw nw  4191 Dec 16 16:31 submission.py
+
+ctx/assets:
+total 334132
+drwxrwsr-x 2 nw nw     4096 Dec 17 00:35 .
+drwxrws--- 3 nw nw     4096 Dec 17 00:35 ..
+-r--r--r-- 1 nw nw 48916014 Dec 17 00:35 cnn_aug_seed0.pt
+-r--r--r-- 1 nw nw 48916014 Dec 17 00:35 cnn_aug_seed1.pt
+-r--r--r-- 1 nw nw 48916014 Dec 17 00:35 cnn_aug_seed2.pt
+-r--r--r-- 1 nw nw 48916140 Dec 17 00:35 cnn_plain_seed10.pt
+-r--r--r-- 1 nw nw 48916140 Dec 17 00:35 cnn_plain_seed11.pt
+-r--r--r-- 1 nw nw 87758138 Dec 17 00:35 dino.pth
+-r--r--r-- 1 nw nw  9785798 Dec 17 00:35 heads.npz

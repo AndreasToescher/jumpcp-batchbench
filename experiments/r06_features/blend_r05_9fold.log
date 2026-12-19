@@ -1,0 +1,18 @@
+features 253 (253 non-constant), tiles 4
+source_1 lam 0.0: mix 0.471 pc 0.586 tg nan | lam 0.25: mix 0.491 pc 0.612 tg nan | lam 0.5: mix 0.503 pc 0.627 tg nan | lam 1.0: mix 0.508 pc 0.633 tg nan | lam 2.0: mix 0.512 pc 0.638 tg nan | lam 3.0: mix 0.509 pc 0.635 tg nan | lam 4.0: mix 0.509 pc 0.634 tg nan | lam cnn: mix 0.508 pc 0.633 tg nan
+source_2 lam 0.0: mix 0.395 pc 0.804 tg 0.190 | lam 0.25: mix 0.406 pc 0.825 tg 0.196 | lam 0.5: mix 0.415 pc 0.839 tg 0.202 | lam 1.0: mix 0.422 pc 0.851 tg 0.208 | lam 2.0: mix 0.424 pc 0.856 tg 0.207 | lam 3.0: mix 0.426 pc 0.858 tg 0.210 | lam 4.0: mix 0.426 pc 0.859 tg 0.210 | lam cnn: mix 0.402 pc 0.851 tg 0.171
+source_3 lam 0.0: mix 0.328 pc 0.732 tg 0.115 | lam 0.25: mix 0.339 pc 0.757 tg 0.120 | lam 0.5: mix 0.346 pc 0.770 tg 0.123 | lam 1.0: mix 0.354 pc 0.786 tg 0.127 | lam 2.0: mix 0.360 pc 0.802 tg 0.128 | lam 3.0: mix 0.360 pc 0.804 tg 0.125 | lam 4.0: mix 0.359 pc 0.805 tg 0.124 | lam cnn: mix 0.334 pc 0.798 tg 0.083
+source_5 lam 0.0: mix 0.321 pc 0.711 tg 0.116 | lam 0.25: mix 0.335 pc 0.742 tg 0.121 | lam 0.5: mix 0.344 pc 0.758 tg 0.127 | lam 1.0: mix 0.351 pc 0.768 tg 0.133 | lam 2.0: mix 0.357 pc 0.773 tg 0.141 | lam 3.0: mix 0.358 pc 0.773 tg 0.143 | lam 4.0: mix 0.359 pc 0.772 tg 0.145 | lam cnn: mix 0.348 pc 0.765 tg 0.130
+source_7 lam 0.0: mix 0.361 pc 0.780 tg 0.144 | lam 0.25: mix 0.375 pc 0.805 tg 0.153 | lam 0.5: mix 0.384 pc 0.821 tg 0.158 | lam 1.0: mix 0.394 pc 0.834 tg 0.169 | lam 2.0: mix 0.403 pc 0.848 tg 0.176 | lam 3.0: mix 0.406 pc 0.849 tg 0.181 | lam 4.0: mix 0.408 pc 0.851 tg 0.183 | lam cnn: mix 0.386 pc 0.834 tg 0.153
+source_8 lam 0.0: mix 0.379 pc 0.834 tg 0.141 | lam 0.25: mix 0.390 pc 0.855 tg 0.147 | lam 0.5: mix 0.399 pc 0.862 tg 0.159 | lam 1.0: mix 0.407 pc 0.867 tg 0.170 | lam 2.0: mix 0.415 pc 0.869 tg 0.183 | lam 3.0: mix 0.418 pc 0.865 tg 0.192 | lam 4.0: mix 0.418 pc 0.863 tg 0.192 | lam cnn: mix 0.402 pc 0.859 tg 0.167
+source_10 lam 0.0: mix 0.333 pc 0.729 tg 0.126 | lam 0.25: mix 0.353 pc 0.779 tg 0.130 | lam 0.5: mix 0.364 pc 0.805 tg 0.132 | lam 1.0: mix 0.374 pc 0.832 tg 0.133 | lam 2.0: mix 0.387 pc 0.852 tg 0.143 | lam 3.0: mix 0.389 pc 0.858 tg 0.143 | lam 4.0: mix 0.388 pc 0.862 tg 0.140 | lam cnn: mix 0.379 pc 0.864 tg 0.120
+source_11 lam 0.0: mix 0.251 pc 0.562 tg 0.087 | lam 0.25: mix 0.270 pc 0.600 tg 0.096 | lam 0.5: mix 0.278 pc 0.620 tg 0.098 | lam 1.0: mix 0.290 pc 0.643 tg 0.105 | lam 2.0: mix 0.298 pc 0.658 tg 0.110 | lam 3.0: mix 0.301 pc 0.659 tg 0.113 | lam 4.0: mix 0.303 pc 0.659 tg 0.118 | lam cnn: mix 0.299 pc 0.658 tg 0.110
+source_15 lam 0.0: mix 0.416 pc 0.519 tg nan | lam 0.25: mix 0.499 pc 0.621 tg nan | lam 0.5: mix 0.548 pc 0.682 tg nan | lam 1.0: mix 0.596 pc 0.743 tg nan | lam 2.0: mix 0.617 pc 0.769 tg nan | lam 3.0: mix 0.622 pc 0.775 tg nan | lam 4.0: mix 0.623 pc 0.776 tg nan | lam cnn: mix 0.619 pc 0.772 tg nan
+fold-mean lam 0.0: poscon 0.695 target 0.131 rest 0.000 test_mix 0.324
+fold-mean lam 0.25: poscon 0.733 target 0.138 rest 0.000 test_mix 0.341
+fold-mean lam 0.5: poscon 0.754 target 0.143 rest 0.000 test_mix 0.351
+fold-mean lam 1.0: poscon 0.773 target 0.149 rest 0.000 test_mix 0.361
+fold-mean lam 2.0: poscon 0.785 target 0.155 rest 0.000 test_mix 0.369
+fold-mean lam 3.0: poscon 0.786 target 0.158 rest 0.000 test_mix 0.371
+fold-mean lam 4.0: poscon 0.787 target 0.159 rest 0.000 test_mix 0.372
+fold-mean lam cnn: poscon 0.782 target 0.133 rest 0.000 test_mix 0.356

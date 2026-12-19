@@ -1,0 +1,22 @@
+=== experiments/r07_final/fit_heads.py
+OK
+=== experiments/r07_final/simulate.py
+OK
+=== experiments/r08_screens/dino_eval.py
+OK
+=== experiments/r08_screens/dino_parity.py
+OK
+=== experiments/r08_screens/tta_screen.py
+OK
+=== experiments/r08_screens/make_docker_test.py
+OK
+=== experiments/r08_screens/dino_embed.py
+OK
+=== experiments/r06_features/features.py
+OK
+=== experiments/r01_baseline/train_loso.py
+OK
+=== experiments/r04b_plate_lda/plate_lda.py
+OK
+=== experiments/r06_features/evaluate_feats.py
+OK

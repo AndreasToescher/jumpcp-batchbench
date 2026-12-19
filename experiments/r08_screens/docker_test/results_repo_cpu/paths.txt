@@ -1,0 +1,1 @@
+cwd=/home/nw/agent/work/j_1745-1/code workdir=/home/nw/agent/work/j_1745-1 src=/home/nw/agent/work/j_1745-1/bundle mode=cpu

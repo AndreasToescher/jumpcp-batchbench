@@ -1,0 +1,19 @@
+{
+ "overall": 0.6592427616926503,
+ "n": 449,
+ "poscon": 0.8273381294964028,
+ "target": 0.5857605177993528,
+ "rest": 0.0,
+ "test_mix": 0.6210032798845861,
+ "seconds": 1708.7166476249695,
+ "n_neg": 100,
+ "plates": [
+  "source_3/JCPQC016",
+  "source_3/B040103a",
+  "source_3/B040103b",
+  "source_3/B040103c",
+  "source_3/B040103d"
+ ],
+ "device": "cpu",
+ "torch": "venv"
+}

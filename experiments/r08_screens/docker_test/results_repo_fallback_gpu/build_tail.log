@@ -1,0 +1,22 @@
+STEP 1/8: FROM python:3.11-slim
+STEP 2/8: WORKDIR /submission
+--> Using cache 0e24049c56839700bc9258d0060113c2689cdf9f8cd8473dd7b558de49d05d7d
+--> 0e24049c5683
+STEP 3/8: RUN pip install --no-cache-dir         --index-url https://download.pytorch.org/whl/cu126         torch==2.13.0+cu126         torchvision==0.28.0+cu126
+--> Using cache 32341746b6edc91e53f9d3943a6c2d3ddedc85b5f3168127b1a2099ca1be4a79
+--> 32341746b6ed
+STEP 4/8: COPY requirements.txt /submission/requirements.txt
+--> Using cache 01881b1ace1b76e40c634b598f8a5c35823d703f29af8382ac7dc86ac4fa5b80
+--> 01881b1ace1b
+STEP 5/8: RUN pip install --no-cache-dir -r /submission/requirements.txt
+--> Using cache 73928444b06055b2c955caf59ab17704030d547435f3aacc99c7ada0f122ea83
+--> 73928444b060
+STEP 6/8: COPY submission.py jcp_pipeline.py features.py /submission/
+--> 55f953ae2772
+STEP 7/8: COPY assets/ /submission/assets/
+--> caf1f1920c37
+STEP 8/8: ENV PYTHONPATH=/submission
+COMMIT jcp-sub:repo-test
+--> 7877166ec6ca
+Successfully tagged localhost/jcp-sub:repo-test
+7877166ec6caa94a89a6c6c0b784c93c17cb2335e16d14feff278d8713a8f57b

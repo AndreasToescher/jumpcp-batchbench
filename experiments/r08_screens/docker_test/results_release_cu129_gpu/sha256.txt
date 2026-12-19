@@ -1,0 +1,7 @@
+assets/cnn_aug_seed0.pt: OK
+assets/cnn_aug_seed1.pt: OK
+assets/cnn_aug_seed2.pt: OK
+assets/cnn_plain_seed10.pt: OK
+assets/cnn_plain_seed11.pt: OK
+assets/dino.pth: OK
+assets/heads.npz: OK

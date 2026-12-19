@@ -1,0 +1,5 @@
+numpy==2.2.6
+scipy==1.15.3
+scikit-image==0.25.2
+timm==1.0.31
+joblib==1.6.0

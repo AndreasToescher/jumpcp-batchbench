@@ -1,0 +1,1 @@
+cwd=/home/nw/agent/work/j_1753-1/code workdir=/home/nw/agent/work/j_1753-1 src=/home/nw/agent/work/j_1753-1/bundle mode=gpu

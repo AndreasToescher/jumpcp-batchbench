@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="title desc">
+<title id="title">Method overview</title>
+<desc id="desc">Test images of a plate pass through three members: hand-crafted profile LDA, a plate-normalised ResNet18 ensemble, and frozen DINOv2 ViT-S/14 embeddings with LDA. Their per-head log-probability blend is routed per plate by a learned plate-type classifier.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7b8494"/></marker></defs>
+<rect x="0" y="0" width="1200" height="660" rx="0" fill="#ffffff"/>
+<text x="28" y="28" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6270" font-weight="700" text-anchor="start" letter-spacing="1.3">METHOD OVERVIEW</text>
+<text x="1172" y="28" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6270" font-weight="400" text-anchor="end">three members · per-plate test-time adaptation · learned router</text>
+<rect x="24" y="44" width="238" height="512" rx="14" fill="#f7f8fb" stroke="#d8dee8" stroke-width="1.2"/>
+<text x="44" y="74" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b6270" font-weight="700" text-anchor="start" letter-spacing="0.9">TEST PLATE (UNLABELLED)</text>
+<rect x="44" y="88" width="31" height="31" rx="4" fill="#3b6fb6"/>
+<text x="59.5" y="134" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" font-weight="400" text-anchor="middle">DNA</text>
+<rect x="81" y="88" width="31" height="31" rx="4" fill="#d17b2f"/>
+<text x="96.5" y="134" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" font-weight="400" text-anchor="middle">RNA</text>
+<rect x="118" y="88" width="31" height="31" rx="4" fill="#4a9b6c"/>
+<text x="133.5" y="134" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" font-weight="400" text-anchor="middle">ER</text>
+<rect x="155" y="88" width="31" height="31" rx="4" fill="#b94a6b"/>
+<text x="170.5" y="134" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" font-weight="400" text-anchor="middle">AGP</text>
+<rect x="192" y="88" width="31" height="31" rx="4" fill="#7b63b0"/>
+<text x="207.5" y="134" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#5b6270" font-weight="400" text-anchor="middle">Mito</text>
+<text x="44" y="162" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#10131a" font-weight="700" text-anchor="start">500 × 500 × 5 uint8 images</text>
+<text x="44" y="181" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6270" font-weight="400" text-anchor="start">one Cell Painting field of view</text>
+<text x="44" y="218" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5b6270" font-weight="700" text-anchor="start" letter-spacing="0.8">METADATA PER IMAGE</text>
+<text x="44" y="238" font-family="Helvetica, Arial, sans-serif" font-size="11.8" fill="#10131a" font-weight="400" text-anchor="start">(source, batch, plate)</text>
+<text x="44" y="258" font-family="Helvetica, Arial, sans-serif" font-size="11.8" fill="#10131a" font-weight="400" text-anchor="start">negative controls (DMSO) per plate</text>
+<line x1="44" y1="276" x2="242" y2="276" stroke="#d9dce2" stroke-width="1.2"/>
+<text x="44" y="302" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5b6270" font-weight="700" text-anchor="start" letter-spacing="0.8">PER-PLATE TEST-TIME STATS</text>
+<text x="44" y="326" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">·  robust per-plate median / MAD</text>
+<text x="44" y="347" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">·  negcon mean / sd (CNN)</text>
+<text x="44" y="368" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">·  per-plate BatchNorm (CNN)</text>
+<text x="44" y="389" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">·  ≤ 96-image BN context (CNN)</text>
+<text x="44" y="410" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">·  per-source whitening</text>
+<text x="44" y="431" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">·  3 router descriptors per plate</text>
+<text x="44" y="482" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#c1121f" font-weight="700" text-anchor="start">No labels are used.</text>
+<text x="44" y="502" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6270" font-weight="400" text-anchor="start">adapt() is a no-op:</text>
+<text x="44" y="520" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6270" font-weight="400" text-anchor="start">all adaptation happens</text>
+<text x="44" y="538" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6270" font-weight="400" text-anchor="start">inside predict().</text>
+<line x1="262" y1="128" x2="298" y2="128" stroke="#7b8494" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="262" y1="302" x2="298" y2="302" stroke="#7b8494" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="262" y1="476" x2="298" y2="476" stroke="#7b8494" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="300" y="44" width="470" height="160" rx="12" fill="#f4f8fd" stroke="#c9dbee" stroke-width="1.2"/>
+<circle cx="328" cy="72" r="13" fill="#0b4f8a"/>
+<text x="328" y="76.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="350" y="77" font-family="Helvetica, Arial, sans-serif" font-size="16.2" fill="#10131a" font-weight="700" text-anchor="start">Hand-crafted profile + LDA</text>
+<text x="322" y="106" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#10131a" font-weight="400" text-anchor="start">4 tiles of 250 px → 253 features per tile → signed-log</text>
+<text x="322" y="127" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#10131a" font-weight="400" text-anchor="start">per-plate robust z-score → per-source whitening</text>
+<text x="322" y="148" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#10131a" font-weight="400" text-anchor="start">LDA head T: 301 classes (293 TARGET + 8 POSCON)</text>
+<text x="322" y="169" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#303745" font-weight="400" text-anchor="start">LDA head C: 8 POSCON classes (compound plates)</text>
+<text x="322" y="192" font-family="Helvetica, Arial, sans-serif" font-size="11.0" fill="#5b6270" font-weight="400" text-anchor="start" font-style="italic">own CellProfiler-style features · no learned image model</text>
+<line x1="770" y1="124" x2="806" y2="124" stroke="#7b8494" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="300" y="214" width="470" height="160" rx="12" fill="#f3faf5" stroke="#c6e2d1" stroke-width="1.2"/>
+<circle cx="328" cy="242" r="13" fill="#2f7d52"/>
+<text x="328" y="246.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="350" y="247" font-family="Helvetica, Arial, sans-serif" font-size="16.2" fill="#10131a" font-weight="700" text-anchor="start">Plate-BN ResNet18 ensemble (5 seeds)</text>
+<text x="322" y="276" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#10131a" font-weight="400" text-anchor="start">5-channel input at 500 px · 3 augmented + 2 plain seeds</text>
+<text x="322" y="297" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#10131a" font-weight="400" text-anchor="start">every BatchNorm layer uses the test plate's own statistics</text>
+<text x="322" y="318" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#10131a" font-weight="400" text-anchor="start">BN context: plate images + ≤ 20 negative controls</text>
+<text x="322" y="339" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#303745" font-weight="400" text-anchor="start">inputs standardised per plate (negcon mean / sd)</text>
+<text x="322" y="362" font-family="Helvetica, Arial, sans-serif" font-size="11.0" fill="#5b6270" font-weight="400" text-anchor="start" font-style="italic">mean log-softmax over the 5 seeds → p_CNN</text>
+<line x1="770" y1="294" x2="806" y2="294" stroke="#7b8494" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="300" y="384" width="470" height="160" rx="12" fill="#f8f5fd" stroke="#d8cbee" stroke-width="1.2"/>
+<circle cx="328" cy="412" r="13" fill="#6a4fa3"/>
+<text x="328" y="416.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="350" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16.2" fill="#10131a" font-weight="700" text-anchor="start">Frozen DINOv2 ViT-S/14 member</text>
+<text x="322" y="446" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#10131a" font-weight="400" text-anchor="start">each channel as grey image at 448 px → [CLS, mean patch]</text>
+<text x="322" y="467" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#10131a" font-weight="400" text-anchor="start">5 × 768 values per image → per-plate robust z-score</text>
+<text x="322" y="488" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#10131a" font-weight="400" text-anchor="start">PCA 512 → per-source whitening → LDA heads T / C</text>
+<text x="322" y="509" font-family="Helvetica, Arial, sans-serif" font-size="12.0" fill="#303745" font-weight="400" text-anchor="start">ViT-S/14 self-supervised on LVD-142M natural images</text>
+<text x="322" y="532" font-family="Helvetica, Arial, sans-serif" font-size="11.0" fill="#5b6270" font-weight="400" text-anchor="start" font-style="italic">frozen backbone · weight μ = 1 in the blend</text>
+<line x1="770" y1="464" x2="806" y2="464" stroke="#7b8494" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="808" y="44" width="368" height="500" rx="14" fill="#fff9ef" stroke="#ead3ad" stroke-width="1.2"/>
+<text x="828" y="74" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b6270" font-weight="700" text-anchor="start" letter-spacing="0.9">PER-PLATE BLEND &amp; ROUTER</text>
+<rect x="828" y="88" width="328" height="84" rx="8" fill="#ffffff" stroke="#e7dcc8" stroke-width="1.2"/>
+<text x="842" y="112" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.8" fill="#10131a" font-weight="700" text-anchor="start">s_i(k) = log p_profile(k)</text>
+<text x="842" y="133" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.8" fill="#10131a" font-weight="700" text-anchor="start">+ 1 · log p_DINOv2(k)</text>
+<text x="842" y="154" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12.8" fill="#10131a" font-weight="700" text-anchor="start">+ 3 · log p_CNN(k)</text>
+<text x="1142" y="154" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#5b6270" font-weight="400" text-anchor="end">renormalised per head</text>
+<rect x="828" y="184" width="328" height="158" rx="8" fill="#ffffff" stroke="#e7dcc8" stroke-width="1.2"/>
+<text x="842" y="207" font-family="Helvetica, Arial, sans-serif" font-size="12.6" fill="#10131a" font-weight="700" text-anchor="start">Learned plate-type router</text>
+<text x="842" y="229" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">1 · POSCON share of profile head T</text>
+<text x="842" y="248" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">2 · POSCON share of CNN predictions</text>
+<text x="842" y="267" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">3 · mean nearest-neighbour cosine similarity</text>
+<text x="842" y="292" font-family="Helvetica, Arial, sans-serif" font-size="11.0" fill="#5b6270" font-weight="400" text-anchor="start">logistic regression, trained on augmented</text>
+<text x="842" y="308" font-family="Helvetica, Arial, sans-serif" font-size="11.0" fill="#5b6270" font-weight="400" text-anchor="start">training plates (no plate-size feature)</text>
+<text x="842" y="330" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="700" text-anchor="start">p_T &gt; 0.5 → target plate, else compound plate</text>
+<rect x="828" y="354" width="158" height="66" rx="8" fill="#fdecee" stroke="#efc5ca" stroke-width="1.2"/>
+<text x="842" y="374" font-family="Helvetica, Arial, sans-serif" font-size="10.8" fill="#c1121f" font-weight="700" text-anchor="start" letter-spacing="0.5">TARGET PLATE</text>
+<text x="842" y="392" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#10131a" font-weight="400" text-anchor="start">head T · 301 classes</text>
+<text x="842" y="408" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5b6270" font-weight="400" text-anchor="start">293 TARGET + 8 POSCON</text>
+<rect x="998" y="354" width="158" height="66" rx="8" fill="#eaf2fa" stroke="#c4d8ed" stroke-width="1.2"/>
+<text x="1012" y="374" font-family="Helvetica, Arial, sans-serif" font-size="10.8" fill="#0b4f8a" font-weight="700" text-anchor="start" letter-spacing="0.5">COMPOUND PLATE</text>
+<text x="1012" y="392" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#10131a" font-weight="400" text-anchor="start">head C · 8 classes</text>
+<text x="1012" y="408" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5b6270" font-weight="400" text-anchor="start">8 POSCON compounds</text>
+<rect x="828" y="434" width="328" height="62" rx="8" fill="#10131a"/>
+<text x="842" y="460" font-family="Helvetica, Arial, sans-serif" font-size="13.2" fill="#ffffff" font-weight="700" text-anchor="start">2000-class probability vector</text>
+<text x="842" y="480" font-family="Helvetica, Arial, sans-serif" font-size="10.8" fill="#c7ced9" font-weight="400" text-anchor="start">float32 · rows sum to 1 · input order</text>
+<text x="842" y="524" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#5b6270" font-weight="400" text-anchor="start">classes outside the routed head: ~1e-30</text>
+<rect x="24" y="574" width="1152" height="62" rx="10" fill="#f2f4f7"/>
+<text x="44" y="599" font-family="Helvetica, Arial, sans-serif" font-size="12.3" fill="#10131a" font-weight="700" text-anchor="start">All adaptation runs inside predict() on unlabelled test images, their (source, batch, plate) metadata and negative controls; adapt() is a no-op.</text>
+<text x="44" y="620" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#5b6270" font-weight="400" text-anchor="start">CNN input normalisation and BatchNorm use negative controls; LDA branches use treated-image statistics. The router has no plate-size input (training plate types: ≥ 250 images).</text>
+</svg>

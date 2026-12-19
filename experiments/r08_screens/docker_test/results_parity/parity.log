@@ -1,0 +1,9 @@
+seed 0 shrunk_plate_z max abs diff 0.0
+seed 0 whiten_by max abs diff 0.0
+seed 1 shrunk_plate_z max abs diff 0.0
+seed 1 whiten_by max abs diff 0.0
+seed 2 shrunk_plate_z max abs diff 0.0
+seed 2 whiten_by max abs diff 0.0
+seed 3 shrunk_plate_z max abs diff 0.0
+seed 3 whiten_by max abs diff 0.0
+PARITY OK

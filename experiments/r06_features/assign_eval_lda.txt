@@ -1,0 +1,16 @@
+source_10 argmax: mix 0.326 pc 0.711 tg 0.126 mask: mix 0.326 pc 0.711 tg 0.126 hungarian: mix 0.322 pc 0.716 tg 0.114 sinkhorn: mix 0.331 pc 0.741 tg 0.114 type_acc 1.000
+source_11 argmax: mix 0.239 pc 0.529 tg 0.087 mask: mix 0.239 pc 0.529 tg 0.087 hungarian: mix 0.241 pc 0.537 tg 0.085 sinkhorn: mix 0.254 pc 0.562 tg 0.093 type_acc 1.000
+source_15 argmax: mix 0.426 pc 0.531 tg nan mask: mix 0.426 pc 0.531 tg nan hungarian: mix 0.441 pc 0.549 tg nan sinkhorn: mix 0.458 pc 0.571 tg nan type_acc 1.000
+source_1 argmax: mix 0.456 pc 0.569 tg nan mask: mix 0.456 pc 0.569 tg nan hungarian: mix 0.455 pc 0.567 tg nan sinkhorn: mix 0.449 pc 0.559 tg nan type_acc 1.000
+source_2 argmax: mix 0.395 pc 0.803 tg 0.190 mask: mix 0.395 pc 0.803 tg 0.190 hungarian: mix 0.395 pc 0.802 tg 0.190 sinkhorn: mix 0.393 pc 0.804 tg 0.187 type_acc 1.000
+source_3 argmax: mix 0.321 pc 0.712 tg 0.115 mask: mix 0.321 pc 0.712 tg 0.115 hungarian: mix 0.321 pc 0.711 tg 0.116 sinkhorn: mix 0.324 pc 0.723 tg 0.113 type_acc 1.000
+source_5 argmax: mix 0.318 pc 0.702 tg 0.116 mask: mix 0.318 pc 0.702 tg 0.116 hungarian: mix 0.318 pc 0.705 tg 0.115 sinkhorn: mix 0.326 pc 0.714 tg 0.124 type_acc 1.000
+source_7 argmax: mix 0.361 pc 0.781 tg 0.144 mask: mix 0.361 pc 0.781 tg 0.144 hungarian: mix 0.346 pc 0.733 tg 0.147 sinkhorn: mix 0.338 pc 0.710 tg 0.147 type_acc 1.000
+source_8 argmax: mix 0.374 pc 0.821 tg 0.141 mask: mix 0.374 pc 0.821 tg 0.141 hungarian: mix 0.373 pc 0.824 tg 0.138 sinkhorn: mix 0.380 pc 0.826 tg 0.147 type_acc 1.000
+
+mean over folds (test-mix from fold-mean subset accuracies):
+  argmax     poscon 0.684 target 0.131 rest 0.000 test_mix 0.320
+  mask       poscon 0.684 target 0.131 rest 0.000 test_mix 0.320
+  hungarian  poscon 0.683 target 0.129 rest 0.000 test_mix 0.318
+  sinkhorn   poscon 0.690 target 0.132 rest 0.000 test_mix 0.322
+wrote experiments/r06_features/assign_eval_lda.json

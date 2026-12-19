@@ -1,0 +1,15 @@
+source_1 lam 0.0: mix 0.406 pc 0.506 tg nan | lam 0.25: mix 0.407 pc 0.507 tg nan | lam 0.5: mix 0.407 pc 0.508 tg nan | lam 1.0: mix 0.410 pc 0.511 tg nan | lam 2.0: mix 0.414 pc 0.516 tg nan | lam cnn: mix 0.422 pc 0.526 tg nan
+source_2 lam 0.0: mix 0.287 pc 0.679 tg 0.076 | lam 0.25: mix 0.290 pc 0.686 tg 0.076 | lam 0.5: mix 0.292 pc 0.691 tg 0.076 | lam 1.0: mix 0.294 pc 0.696 tg 0.077 | lam 2.0: mix 0.296 pc 0.703 tg 0.076 | lam cnn: mix 0.292 pc 0.697 tg 0.072
+source_3 lam 0.0: mix 0.242 pc 0.590 tg 0.051 | lam 0.25: mix 0.242 pc 0.593 tg 0.051 | lam 0.5: mix 0.243 pc 0.596 tg 0.050 | lam 1.0: mix 0.246 pc 0.604 tg 0.051 | lam 2.0: mix 0.247 pc 0.611 tg 0.048 | lam cnn: mix 0.234 pc 0.628 tg 0.012
+source_5 lam 0.0: mix 0.250 pc 0.607 tg 0.055 | lam 0.25: mix 0.252 pc 0.613 tg 0.055 | lam 0.5: mix 0.254 pc 0.616 tg 0.057 | lam 1.0: mix 0.257 pc 0.622 tg 0.058 | lam 2.0: mix 0.260 pc 0.628 tg 0.059 | lam cnn: mix 0.263 pc 0.642 tg 0.056
+source_7 lam 0.0: mix 0.273 pc 0.645 tg 0.073 | lam 0.25: mix 0.275 pc 0.649 tg 0.074 | lam 0.5: mix 0.277 pc 0.653 tg 0.075 | lam 1.0: mix 0.280 pc 0.657 tg 0.076 | lam 2.0: mix 0.279 pc 0.659 tg 0.074 | lam cnn: mix 0.284 pc 0.672 tg 0.074
+source_8 lam 0.0: mix 0.292 pc 0.701 tg 0.070 | lam 0.25: mix 0.294 pc 0.706 tg 0.071 | lam 0.5: mix 0.296 pc 0.710 tg 0.071 | lam 1.0: mix 0.298 pc 0.717 tg 0.071 | lam 2.0: mix 0.300 pc 0.721 tg 0.072 | lam cnn: mix 0.305 pc 0.724 tg 0.078
+source_10 lam 0.0: mix 0.254 pc 0.625 tg 0.051 | lam 0.25: mix 0.258 pc 0.635 tg 0.051 | lam 0.5: mix 0.262 pc 0.645 tg 0.051 | lam 1.0: mix 0.268 pc 0.661 tg 0.052 | lam 2.0: mix 0.273 pc 0.675 tg 0.052 | lam cnn: mix 0.272 pc 0.693 tg 0.038
+source_11 lam 0.0: mix 0.201 pc 0.465 tg 0.059 | lam 0.25: mix 0.203 pc 0.470 tg 0.060 | lam 0.5: mix 0.204 pc 0.474 tg 0.059 | lam 1.0: mix 0.208 pc 0.483 tg 0.061 | lam 2.0: mix 0.210 pc 0.488 tg 0.060 | lam cnn: mix 0.207 pc 0.511 tg 0.039
+source_15 lam 0.0: mix 0.461 pc 0.574 tg nan | lam 0.25: mix 0.464 pc 0.578 tg nan | lam 0.5: mix 0.470 pc 0.585 tg nan | lam 1.0: mix 0.475 pc 0.592 tg nan | lam 2.0: mix 0.480 pc 0.598 tg nan | lam cnn: mix 0.477 pc 0.595 tg nan
+fold-mean lam 0.0: poscon 0.599 target 0.062 rest 0.000 test_mix 0.251
+fold-mean lam 0.25: poscon 0.604 target 0.063 rest 0.000 test_mix 0.253
+fold-mean lam 0.5: poscon 0.609 target 0.063 rest 0.000 test_mix 0.255
+fold-mean lam 1.0: poscon 0.616 target 0.064 rest 0.000 test_mix 0.258
+fold-mean lam 2.0: poscon 0.622 target 0.063 rest 0.000 test_mix 0.260
+fold-mean lam cnn: poscon 0.632 target 0.053 rest 0.000 test_mix 0.258

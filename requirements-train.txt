@@ -1,0 +1,5 @@
+# Extra dependencies for the training and validation scripts in experiments/.
+# The inference image is built from requirements.txt and the torch/torchvision pins in the Dockerfile;
+# training also needs those plus torch, torchvision, pandas and scikit-learn.
+pandas==2.3.3
+scikit-learn==1.7.2

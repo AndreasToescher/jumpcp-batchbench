@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="title desc">
+<title id="title">Leave-one-source-out validation</title>
+<desc id="desc">Approximate leave-one-source-out results: stacked bars of test-mix accuracy for the profile LDA reference (0.323), profile plus one r05 CNN per fold (0.368), the selected recipe with frozen DINOv2 using one r05 CNN per fold (0.396), and DINOv2 LDA with the shared ensemble router (0.350). The final package uses five CNN seeds and its independent CV was not measured; the router is not fully nested.</desc>
+<rect x="0" y="0" width="1200" height="470" rx="0" fill="#ffffff"/>
+<text x="28" y="38" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#10131a" font-weight="700" text-anchor="start">Leave-one-source-out validation (9 public sources)</text>
+<text x="28" y="61" font-family="Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6270" font-weight="400" text-anchor="start">test-mix = 0.362 · POSCON + 0.549 · TARGET + 0.089 · REST  (private test composition)</text>
+<rect x="760" y="42" width="12" height="12" rx="2" fill="#0b4f8a"/>
+<text x="778" y="52.5" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">POSCON 36.2%</text>
+<rect x="879.2" y="42" width="12" height="12" rx="2" fill="#c1121f"/>
+<text x="897.2" y="52.5" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">TARGET 54.9%</text>
+<rect x="998.4000000000001" y="42" width="12" height="12" rx="2" fill="#a8adb7"/>
+<text x="1016.4000000000001" y="52.5" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#10131a" font-weight="400" text-anchor="start">REST 8.9%</text>
+<line x1="330.0" y1="90" x2="330.0" y2="320.0" stroke="#b7bec8" stroke-width="1"/>
+<text x="330.0" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b6270" font-weight="400" text-anchor="middle">0.0</text>
+<line x1="458.4090909090909" y1="90" x2="458.4090909090909" y2="320.0" stroke="#d9dce2" stroke-width="1"/>
+<text x="458.4090909090909" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b6270" font-weight="400" text-anchor="middle">0.1</text>
+<line x1="586.8181818181818" y1="90" x2="586.8181818181818" y2="320.0" stroke="#d9dce2" stroke-width="1"/>
+<text x="586.8181818181818" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b6270" font-weight="400" text-anchor="middle">0.2</text>
+<line x1="715.2272727272727" y1="90" x2="715.2272727272727" y2="320.0" stroke="#d9dce2" stroke-width="1"/>
+<text x="715.2272727272727" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b6270" font-weight="400" text-anchor="middle">0.3</text>
+<line x1="843.6363636363636" y1="90" x2="843.6363636363636" y2="320.0" stroke="#d9dce2" stroke-width="1"/>
+<text x="843.6363636363636" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b6270" font-weight="400" text-anchor="middle">0.4</text>
+<text x="318.0" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b6270" font-weight="400" text-anchor="end">test-mix accuracy</text>
+<rect x="24" y="220.0" width="1152" height="46.0" rx="8" fill="#fdf4f4"/>
+<text x="40" y="130.0" font-family="Helvetica, Arial, sans-serif" font-size="15.0" fill="#10131a" font-weight="500" text-anchor="start">Hand-crafted profile + LDA</text>
+<text x="40" y="146.0" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#5b6270" font-weight="400" text-anchor="start">reference recipe · plate-size routing</text>
+<rect x="330.00" y="116.00" width="321.10" height="26.00" fill="#0b4f8a"/>
+<rect x="651.10" y="116.00" width="93.96" height="26.00" fill="#c1121f"/>
+<text x="755.0561285826849" y="134.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#10131a" font-weight="600" text-anchor="start">0.323</text>
+<text x="40" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="15.0" fill="#10131a" font-weight="500" text-anchor="start">+ plate-BN ResNet18</text>
+<text x="40" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#5b6270" font-weight="400" text-anchor="start">one r05 CNN per fold · λ = 3 · learned router</text>
+<rect x="330.00" y="172.00" width="361.87" height="26.00" fill="#0b4f8a"/>
+<rect x="691.87" y="172.00" width="110.54" height="26.00" fill="#c1121f"/>
+<rect x="802.41" y="172.00" width="0.06" height="26.00" fill="#a8adb7"/>
+<text x="812.4658520388062" y="190.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#10131a" font-weight="600" text-anchor="start">0.368</text>
+<text x="40" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="15.0" fill="#c1121f" font-weight="700" text-anchor="start">+ frozen DINOv2 member</text>
+<text x="40" y="258.0" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#5b6270" font-weight="400" text-anchor="start">component screen, one r05 CNN per fold · μ = 1</text>
+<rect x="330.00" y="228.00" width="370.74" height="26.00" fill="#0b4f8a"/>
+<rect x="700.74" y="228.00" width="137.34" height="26.00" fill="#c1121f" stroke="#ffffff" stroke-width="1"/>
+<rect x="838.08" y="228.00" width="0.09" height="26.00" fill="#a8adb7" stroke="#ffffff" stroke-width="1"/>
+<rect x="328.5" y="226.5" width="511.17571626612823" height="29.0" rx="2" fill="none" stroke="#c1121f" stroke-width="1.6"/>
+<text x="850.1757162661282" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#c1121f" font-weight="700" text-anchor="start">0.396</text>
+<text x="902.1757162661282" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="11.0" fill="#c1121f" font-weight="700" text-anchor="start">selected recipe</text>
+<text x="40" y="298.0" font-family="Helvetica, Arial, sans-serif" font-size="15.0" fill="#10131a" font-weight="500" text-anchor="start">DINOv2 LDA + shared router</text>
+<text x="40" y="314.0" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#5b6270" font-weight="400" text-anchor="start">embeddings classified; routing from profile + CNN</text>
+<rect x="330.00" y="284.00" width="337.77" height="26.00" fill="#0b4f8a"/>
+<rect x="667.77" y="284.00" width="111.10" height="26.00" fill="#c1121f"/>
+<rect x="778.87" y="284.00" width="0.09" height="26.00" fill="#a8adb7"/>
+<text x="788.9613066827538" y="302.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#10131a" font-weight="600" text-anchor="start">0.350</text>
+<line x1="28" y1="360" x2="1172" y2="360" stroke="#d9dce2" stroke-width="1.2"/>
+<text x="28" y="378" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#5b6270" font-weight="400" text-anchor="start">Fold-mean: subset accuracies averaged over the 9 folds (TARGET over 7 folds with target plates; per-fold scores renormalise over available subsets), mixed with the test weights. Worst source: 0.301 → 0.332.</text>
+<text x="28" y="397" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#5b6270" font-weight="400" text-anchor="start">The component screen uses one r05 CNN per fold (not the final 5-seed CNN ensemble), and the router is not fully nested (see README).</text>
+<text x="28" y="416" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#5b6270" font-weight="400" text-anchor="start">Held-out source_3 simulation of the shipped code (2 CNNs + DINOv2; LDA/PCA fit without source_3, router caveat above; 13,916 images): 0.372 test-mix in 885 s. REST contribution is &lt; 0.001 on every bar (invisible).</text>
+</svg>

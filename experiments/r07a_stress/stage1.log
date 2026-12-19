@@ -1,0 +1,51 @@
+source_1 plate done 13s
+source_1 shrunk done 29s
+source_1 hybrid done 40s
+source_2 plate done 17s
+source_2 shrunk done 39s
+source_2 hybrid done 58s
+source_3 plate done 21s
+source_3 shrunk done 43s
+source_3 hybrid done 62s
+source_5 plate done 21s
+source_5 shrunk done 44s
+source_5 hybrid done 66s
+source_7 plate done 23s
+source_7 shrunk done 50s
+source_7 hybrid done 90s
+source_8 plate done 28s
+source_8 shrunk done 47s
+source_8 hybrid done 64s
+source_10 plate done 13s
+source_10 shrunk done 30s
+source_10 hybrid done 46s
+source_11 plate done 14s
+source_11 shrunk done 30s
+source_11 hybrid done 43s
+source_15 plate done 13s
+source_15 shrunk done 27s
+source_15 hybrid done 41s
+
+== feat (folds: 9) fold-mean test-mix [worst fold] ==
+  norm   route          none         sub50    tgt_drop30    tgt_merge2    cmp_merge2    cmp_merge8     cmp_pos50
+hybrid content 0.212 [0.125] 0.205 [0.134] 0.206 [0.125] 0.211 [0.125] 0.206 [0.095] 0.204 [0.101] 0.212 [0.131]
+hybrid    size 0.316 [0.239] 0.246 [0.188] 0.248 [0.191] 0.316 [0.236] 0.307 [0.240] 0.196 [0.139] 0.314 [0.242]
+hybrid    soft 0.252 [0.192] 0.240 [0.173] 0.248 [0.189] 0.251 [0.190] 0.252 [0.198] 0.254 [0.192] 0.247 [0.199]
+ plate content 0.191 [0.082] 0.184 [0.089] 0.186 [0.082] 0.191 [0.082] 0.189 [0.077] 0.184 [0.078] 0.195 [0.091]
+ plate    size 0.322 [0.245] 0.245 [0.189] 0.251 [0.196] 0.322 [0.244] 0.312 [0.245] 0.193 [0.131] 0.317 [0.244]
+ plate    soft 0.243 [0.172] 0.227 [0.162] 0.238 [0.172] 0.242 [0.172] 0.242 [0.164] 0.242 [0.169] 0.237 [0.172]
+shrunk content 0.201 [0.092] 0.196 [0.097] 0.195 [0.092] 0.200 [0.092] 0.195 [0.082] 0.188 [0.081] 0.208 [0.107]
+shrunk    size 0.323 [0.246] 0.250 [0.194] 0.252 [0.195] 0.322 [0.244] 0.313 [0.246] 0.194 [0.131] 0.321 [0.248]
+shrunk    soft 0.250 [0.187] 0.241 [0.176] 0.245 [0.183] 0.249 [0.185] 0.247 [0.181] 0.246 [0.176] 0.249 [0.191]
+
+== blend (folds: 4) fold-mean test-mix [worst fold] ==
+  norm   route          none         sub50    tgt_drop30    tgt_merge2    cmp_merge2    cmp_merge8     cmp_pos50
+hybrid content 0.360 [0.333] 0.357 [0.329] 0.357 [0.330] 0.360 [0.333] 0.360 [0.333] 0.360 [0.332] 0.357 [0.333]
+hybrid    size 0.385 [0.354] 0.297 [0.283] 0.298 [0.281] 0.385 [0.354] 0.376 [0.353] 0.358 [0.333] 0.382 [0.348]
+hybrid    soft 0.362 [0.336] 0.358 [0.330] 0.359 [0.331] 0.361 [0.336] 0.361 [0.335] 0.362 [0.334] 0.358 [0.335]
+ plate content 0.359 [0.330] 0.356 [0.325] 0.356 [0.326] 0.359 [0.330] 0.358 [0.327] 0.358 [0.326] 0.356 [0.327]
+ plate    size 0.386 [0.356] 0.297 [0.283] 0.298 [0.283] 0.386 [0.356] 0.378 [0.355] 0.358 [0.330] 0.382 [0.351]
+ plate    soft 0.361 [0.334] 0.357 [0.327] 0.357 [0.327] 0.361 [0.334] 0.360 [0.332] 0.360 [0.333] 0.357 [0.331]
+shrunk content 0.361 [0.333] 0.360 [0.330] 0.358 [0.329] 0.361 [0.334] 0.360 [0.329] 0.359 [0.328] 0.360 [0.336]
+shrunk    size 0.386 [0.356] 0.298 [0.285] 0.298 [0.282] 0.387 [0.356] 0.378 [0.355] 0.359 [0.331] 0.383 [0.350]
+shrunk    soft 0.362 [0.336] 0.361 [0.333] 0.359 [0.329] 0.362 [0.336] 0.361 [0.334] 0.362 [0.335] 0.360 [0.336]

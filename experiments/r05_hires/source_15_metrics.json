@@ -1,0 +1,26 @@
+{
+ "overall": 0.5656435802667523,
+ "n": 6223,
+ "poscon": 0.7674012655465852,
+ "rest": 0.001829268292682927,
+ "test_mix": 0.616223066069627,
+ "fold": "source_15",
+ "steps": 6000,
+ "train_time_s": 1352.5629558563232,
+ "args": {
+  "out": "data/r05",
+  "folds": "source_7,source_8,source_10,source_11,source_1,source_15",
+  "steps": 6000,
+  "groups": 4,
+  "n_treat": 32,
+  "n_neg": 12,
+  "crop": 256,
+  "lr": 0.001,
+  "wd": 0.05,
+  "seed": 0,
+  "smoke": false,
+  "res": 500,
+  "eval_ctx": 96,
+  "workers": 4
+ }
+}
